@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="64" height="64" viewBox="0 0 64 64">
+<defs>
+<linearGradient id="linear-pattern-0" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="16" y2="16" gradientTransform="matrix(4, 0, 0, 4, 0, 0)">
+<stop offset="0" stop-color="rgb(89%, 72%, 40%)" stop-opacity="1"/>
+<stop offset="1" stop-color="rgb(65%, 45%, 20%)" stop-opacity="1"/>
+</linearGradient>
+</defs>
+<path fill-rule="nonzero" fill="url(#linear-pattern-0)" d="M 48 4 C 54.628906 4 60 9.371094 60 16 L 60 48 C 60 54.628906 54.628906 60 48 60 L 16 60 C 9.371094 60 4 54.628906 4 48 L 4 16 C 4 9.371094 9.371094 4 16 4 Z M 48 4 "/>
+<path fill-rule="nonzero" fill="rgb(16%, 11%, 7%)" fill-opacity="1" d="M 18 52 L 46 52 L 44.800781 46.398438 L 41.601562 46.398438 C 42.398438 36 46.398438 28 43.199219 20 C 40.800781 13.601562 33.601562 10.398438 27.199219 11.199219 L 26.398438 16 C 20.800781 18.398438 16 24 14.398438 29.601562 L 17.601562 33.601562 L 24.800781 30.398438 C 26.398438 34.398438 22.398438 40 20.800781 46.398438 L 19.199219 46.398438 Z M 18 52 "/>
+</svg>
