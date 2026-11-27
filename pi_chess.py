@@ -956,6 +956,9 @@ def error_list_dialog(parent, title, errors):
 # ----------------------------------------------------------------------------
 # Chess Gauntlet: the game in its own window (WebKitGTK engine, no browser needed)
 # ----------------------------------------------------------------------------
+# The Pi's GPU path in WebKit draws garbled stripes over VNC, so draw in software instead
+os.environ.setdefault("WEBKIT_DISABLE_DMABUF_RENDERER", "1")
+os.environ.setdefault("WEBKIT_DISABLE_COMPOSITING_MODE", "1")
 gi.require_version("WebKit2", "4.1")
 from gi.repository import WebKit2  # noqa: E402
 
@@ -1016,7 +1019,7 @@ class ChessWindow(Gtk.ApplicationWindow):
         s.set_enable_developer_extras(False)
         s.set_allow_file_access_from_file_urls(True)
         s.set_javascript_can_access_clipboard(True)
-        s.set_hardware_acceleration_policy(WebKit2.HardwareAccelerationPolicy.ON_DEMAND)
+        s.set_hardware_acceleration_policy(WebKit2.HardwareAccelerationPolicy.NEVER)
         self.view.set_background_color(Gdk.RGBA(0.12, 0.08, 0.05, 1))
         self.view.connect("context-menu", lambda *a: True)
         self.view.connect("decide-policy", self._policy)
